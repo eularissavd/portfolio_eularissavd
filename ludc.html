@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>LUDC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="ludc">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens2/ludc/ludc.png" class="bg" alt="Capa ludc">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Identidade Visual • Branding • Design Gráfico • Direção de Arte • Aplicações de Marca</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case ludc">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool figma">
+      <img src="imagens/icons/figma.png" alt="Figma">
+      <span>Figma</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/ludc/ludc1.png" alt="Arte 1">
+    <img src="imagens2/ludc/ludc2.png" alt="Arte 2">
+    <img src="imagens2/ludc/ludc3.png" alt="Arte 3">
+    <img src="imagens2/ludc/ludc4.png" alt="Arte 4">
+    <img src="imagens2/ludc/ludc5.png" alt="Arte 5">
+    <img src="imagens2/ludc/ludc6.png" alt="Arte 6">
+    <img src="imagens2/ludc/ludc7.png" alt="Arte 7">
+    <img src="imagens2/ludc/ludc8.png" alt="Arte 8">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto desenvolvido em parceria com a LUDC (Liga Universitária da Diversidade e Comunidade), com o objetivo de reformular e modernizar a identidade visual da organização, fortalecendo sua presença e representatividade no meio acadêmico.
+    <p style="text-align: justify;">
+      A proposta partiu da necessidade de atualizar a comunicação da liga, tornando-a mais contemporânea, inclusiva e alinhada aos valores de diversidade, pertencimento e comunidade. O processo envolveu uma construção estratégica da identidade, buscando equilíbrio entre expressão visual e significado institucional.
+    </p>
+    <p style="text-align: justify;">
+    Foram desenvolvidos elementos centrais da marca, incluindo:
+Novo mascote, pensado para representar a identidade e os valores da liga
+Tipografia, escolhida para garantir legibilidade e personalidade
+Brasão, reinterpretado com uma abordagem mais atual e versátil
+    </p>
+    <p style="text-align: justify;">
+    Além da criação da identidade, o projeto também contemplou aplicações práticas da marca, com simulações em produtos e materiais que futuramente seriam comercializados, reforçando o potencial de uso e expansão da identidade no contexto real.
+    </p>
+    <p style="text-align: justify;">
+        A construção visual priorizou coerência, representatividade e adaptabilidade, resultando em uma identidade mais forte, atual e conectada com seu público.
+    </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

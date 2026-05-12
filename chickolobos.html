@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CHICKOLOBOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="chickolobos">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens1/chickolobos/capa-chickolobos.png" class="bg">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Campanha • Eventos • Design Gráfico • Social Media • Co-Branding</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case chickolobos">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool ilustrator">
+      <img src="imagens/icons/illustrator.png" alt="Illustrator">
+      <span>Illustrator</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens1/chickolobos/chickolobos1.png"alt="Arte 1">
+    <img src="imagens1/chickolobos/chickolobos2.png"alt="Arte 2">
+    <img src="imagens1/chickolobos/chickolobos3.png"alt="Arte 3">
+    <img src="imagens1/chickolobos/chickolobos4.png"alt="Arte 4">
+    <img src="imagens1/chickolobos/chickolobos5.png"alt="Arte 5">
+    <img src="imagens1/chickolobos/chickolobos6.png"alt="Arte 6">
+    <img src="imagens1/chickolobos/chickolobos7.png"alt="Arte 7">
+    <img src="imagens1/chickolobos/chickolobos8.png"alt="Arte 8">
+    <img src="imagens1/chickolobos/chickolobos9.png"alt="Arte 9">
+    <img src="imagens1/chickolobos/chickolobos10.png"alt="Arte 10">
+    <img src="imagens1/chickolobos/chickolobos11.png"alt="Arte 11">
+    <img src="imagens1/chickolobos/chickolobos12.png"alt="Arte 12">
+    <img src="imagens1/chickolobos/chickolobos13.png"alt="Arte 13">
+    <img src="imagens1/chickolobos/chickolobos14.png"alt="Arte 14">
+    <img src="imagens1/chickolobos/chickolobos15.png"alt="Arte 15">
+    <img src="imagens1/chickolobos/chickolobos16.png"alt="Arte 16">
+    <img src="imagens1/chickolobos/chickolobos17.png"alt="Arte 17">
+    <img src="imagens1/chickolobos/chickolobos18.png"alt="Arte 18">
+    <img src="imagens1/chickolobos/chickolobos19.png"alt="Arte 19">
+    <img src="imagens1/chickolobos/chickolobos20.png"alt="Arte 20">
+    <img src="imagens1/chickolobos/chickolobos21.png"alt="Arte 21">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+    <p style="text-align: justify;">
+    Projeto desenvolvido para a Atlética de Comunicação da Universidade Cidade de São Paulo (Chickoloco), em parceria com a Atlética de Arquitetura e Urbanismo (Lobos), com foco na criação da identidade visual e campanha de divulgação da festa “ChickoLobos”.
+
+Este foi meu primeiro projeto voltado ao live marketing, com o desafio de integrar visualmente duas marcas distintas em uma comunicação única, mantendo a essência e identidade de ambas as atléticas. A proposta exigiu um trabalho estratégico de co-branding, equilibrando elementos visuais, cores e linguagem para garantir coerência e reconhecimento por parte dos dois públicos.
+
+O projeto foi desenvolvido a partir de uma construção em camadas, explorando elementos gráficos relevantes para o contexto universitário e criando uma estética dinâmica e atrativa. A campanha contou com diversas variações de peças, adaptadas para diferentes objetivos de comunicação.
+
+Foram produzidos materiais em múltiplos formatos, incluindo posts para feed, stories, banners e peças em A4, assegurando consistência visual e presença em diferentes canais de divulgação.
+
+Além da identidade principal, foram desenvolvidas variações específicas para divulgação de atrações, parceiros, open bar, ativações, lotes e chamadas promocionais, ampliando o alcance e o engajamento da campanha.
+
+O evento obteve excelente adesão, com mais de 200 ingressos vendidos, evidenciando a efetividade da estratégia visual e da comunicação aplicada.
+
+    </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

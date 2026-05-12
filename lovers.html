@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>LOVERS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="lovers">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header> 
+
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagen2s/lovers/lovers.png" class="bg" alt="Capa ChickoLovers">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Campanha • Eventos • Design Gráfico • Social Media • Branding</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case lovers">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool ilustrator">
+      <img src="imagens/icons/illustrator.png" alt="Illustrator">
+      <span>Illustrator</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/lovers/lovers1.png" alt="Arte 1">
+    <img src="imagens2/lovers/lovers2.png" alt="Arte 2">
+    <img src="imagens2/lovers/lovers3.png" alt="Arte 3">
+    <img src="imagens2/lovers/lovers4.png" alt="Arte 4">
+    <img src="imagens2/lovers/lovers5.png" alt="Arte 5">
+    <img src="imagens2/lovers/lovers6.png" alt="Arte 6">
+    <img src="imagens2/lovers/lovers7.png" alt="Arte 7">
+    <img src="imagens2/lovers/lovers8.png" alt="Arte 8">
+    <img src="imagens2/lovers/lovers9.png" alt="Arte 9">
+    <img src="imagens2/lovers/lovers10.png" alt="Arte 10">
+    <img src="imagens2/lovers/lovers11.png" alt="Arte 11">
+    <img src="imagens2/lovers/lovers12.png" alt="Arte 12">
+    <img src="imagens2/lovers/lovers13.png" alt="Arte 13">
+    <img src="imagens2/lovers/lovers14.png" alt="Arte 14">
+    <img src="imagens2/lovers/lovers15.png" alt="Arte 15">
+    <img src="imagens2/lovers/lovers16.png" alt="Arte 16">
+    <img src="imagens2/lovers/lovers17.png" alt="Arte 17">
+    <img src="imagens2/lovers/lovers18.png" alt="Arte 18">
+    <img src="imagens2/lovers/lovers19.png" alt="Arte 19">
+    <img src="imagens2/lovers/lovers20.png" alt="Arte 20">
+    <img src="imagens2/lovers/lovers21.png" alt="Arte 21">
+    <img src="imagens2/lovers/lovers22.png" alt="Arte 22">
+    <img src="imagens2/lovers/lovers23.png" alt="Arte 23">
+    <img src="imagens2/lovers/lovers24.png" alt="Arte 24">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto desenvolvido para a Atlética de Comunicação da Universidade Cidade de São Paulo (Chickoloco), com foco na divulgação da festa temática “ChickoLovers”, baseada em uma identidade leve, divertida e centrada no conceito de amor — inspirado em uma piada interna da atlética.
+    </p>
+
+    <p style="text-align: justify;">
+      A proposta consistia em criar uma campanha visual completa que mantivesse a identidade já consolidada da atlética, ao mesmo tempo em que incorporasse novos elementos gráficos voltados ao tema.
+    </p>
+
+    <p style="text-align: justify;">
+      O projeto foi construído a partir de uma abordagem em camadas, explorando cores, texturas e elementos visuais estratégicos para transmitir energia, pertencimento e conexão com o público universitário.
+    </p>
+
+    <p style="text-align: justify;">
+      Foram desenvolvidas diversas peças para diferentes formatos e pontos de contato, incluindo posts para feed, stories, banners, materiais em A4 e capas de Reels, garantindo consistência visual e adaptabilidade da campanha em múltiplas plataformas.
+    </p>
+
+    <p style="text-align: justify;">
+      Além da identidade principal, também foram criadas variações específicas para divulgação de atrações, parceiros, open bar, ativações, lotes e chamadas promocionais, ampliando o alcance e engajamento da campanha.
+    </p>
+
+    <p style="text-align: justify;">
+      O evento alcançou resultados expressivos, com mais de 200 ingressos vendidos, reforçando a efetividade da estratégia visual e da comunicação aplicada.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

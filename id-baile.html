@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ID VISUAL BAILE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="idvisual-baile">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagen2/baile/capa-baile.png" class="bg" alt="Capa baile">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Branding • Identidade Visual • Design Gráfico • Direção de Arte • Social Media</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case baile">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool figma">
+      <img src="imagens/icons/figma.png" alt="Figma">
+      <span>Figma</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/baile/baile1.png" alt="Arte 1">
+    <img src="imagens2/baile/baile2.png" alt="Arte 2">
+    <img src="imagens2/baile/baile3.png" alt="Arte 3">
+    <img src="imagens2/baile/baile4.png" alt="Arte 4">
+    <img src="imagens2/baile/baile5.png" alt="Arte 5">
+    <img src="imagens2/baile/baile6.png" alt="Arte 6">
+    <img src="imagens2/baile/baile8.png" alt="Arte 8">
+    <img src="imagens2/baile/baile10.png" alt="Arte 10">
+    <img src="imagens2/baile/baile11.png" alt="Arte 11">
+    <img src="imagens2/baile/baile12.png" alt="Arte 12">
+    <img src="imagens2/baile/baile13.png" alt="Arte 13">
+    <img src="imagens2/baile/baile14.png" alt="Arte 14">
+    <img src="imagens2/baile/baile16.png" alt="Arte 16">
+    <video src="imagens2/baile/baile7.mp4" alt="Arte 7">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto desenvolvido a partir do convite de um produtor de eventos do meio universitário, que entrou em contato após conhecer meus trabalhos anteriores, com o objetivo de criar a identidade visual da festa “Baile Integra Tudo”.
+
+A proposta consistiu na construção de uma identidade completa e versátil, capaz de se destacar no cenário universitário e dialogar diretamente com o público jovem. O desafio envolveu desenvolver uma linguagem visual marcante, com potencial de desdobramento para diferentes edições e variações do evento.
+
+Foram criados todos os elementos essenciais da marca, incluindo:
+
+Logotipo, com foco em impacto e reconhecimento
+Mascote, pensado para reforçar a personalidade da festa
+Paleta de cores e elementos gráficos, garantindo consistência visual
+Ícones e recursos visuais, ampliando as possibilidades de aplicação
+
+Além da identidade base, o projeto também incluiu aplicações práticas e materiais promocionais, como produtos e peças para redes sociais (com foco em stories), assegurando presença digital e coerência em diferentes pontos de contato.
+
+O resultado foi uma identidade forte, adaptável e alinhada ao universo das festas universitárias, que contribuiu para a consolidação da marca. A parceria evoluiu para o desenvolvimento de outras duas festas do mesmo produtor, reforçando a continuidade do trabalho e a confiança no processo criativo.
+ </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

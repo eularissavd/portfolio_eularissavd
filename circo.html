@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CIRCO DOS PECADOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="circo-dos-pecados">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header> 
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagen2s/circo/capa-circo.png" class="bg" alt="Capa circo">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Campanha • Eventos • Design Gráfico • Social Media • Experiência de Marca</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case circo">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool ilustrator">
+      <img src="imagens/icons/illustrator.png" alt="Illustrator">
+      <span>Illustrator</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/circo/circo.png" alt="Arte 1">
+    <img src="imagens2/circo/circo1.png" alt="Arte 2">
+    <img src="imagens2/circo/circo2.png" alt="Arte 3">
+    <img src="imagens2/circo/circo3.png" alt="Arte 4">
+    <img src="imagens2/circo/circo4.png" alt="Arte 5">
+    <img src="imagens2/circo/circo5.png" alt="Arte 6">
+    <img src="imagens2/circo/circo6.png" alt="Arte 7">
+    <img src="imagens2/circo/circo7.png" alt="Arte 8">
+    <img src="imagens2/circo/circo8.png" alt="Arte 9">
+    <img src="imagens2/circo/circo9.png" alt="Arte 10">
+    <img src="imagens2/circo/circo10.png" alt="Arte 11">
+    <img src="imagens2/circo/circo11.png" alt="Arte 12">
+    <img src="imagens2/circo/circo12.png" alt="Arte 13">
+    <img src="imagens2/circo/circo13.png" alt="Arte 14">
+    <img src="imagens2/circo/circo14.png" alt="Arte 15">
+    <img src="imagens2/circo/circo15.png" alt="Arte 16">
+    <img src="imagens2/circo/circo16.png" alt="Arte 17">
+    <img src="imagens2/circo/circo17.png" alt="Arte 18">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+        <p style="text-align: justify;">
+    Projeto desenvolvido como a segunda edição de eventos do “Baile Integra Tudo”, dando continuidade ao sucesso da festa de lançamento e expandindo o conceito da marca dentro do universo de eventos universitários.
+
+A proposta criativa da “Circo dos Pecados” foi construída a partir de uma experiência totalmente temática e imersiva, explorando o imaginário circense com uma abordagem mais intensa e provocativa. O desafio consistiu em traduzir esse conceito em uma identidade visual impactante, capaz de gerar curiosidade, engajamento e antecipação no público.
+
+A direção de arte trabalhou com elementos visuais marcantes, contrastes e composições expressivas, reforçando a atmosfera do evento e criando uma comunicação alinhada com a proposta sensorial da festa.
+
+Foram desenvolvidas peças para diferentes formatos e pontos de contato, incluindo posts para feed, stories, banners e materiais em A4, garantindo consistência visual e presença nas estratégias de divulgação.
+
+Além da campanha digital, o conceito se estendeu para a execução do evento, com iluminação temática e participação do público caracterizado, fortalecendo a imersão e a experiência de marca.
+
+A continuidade do projeto reforça a construção de identidade do “Baile Integra Tudo” como uma marca de festas com forte apelo temático e experiências marcantes.
+        </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

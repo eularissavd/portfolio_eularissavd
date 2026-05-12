@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>SÃO LUCAS E MENDEL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="slm">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens4/slm/hospital-slm.png" class="bg" alt="Capa slm">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Projeto Acadêmico • UX/UI • Desenvolvimento Web • Full Stack • Branding</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case slm">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+    <div class="case-tools">
+
+    <div class="tool css">
+      <img src="imagens/icons/css.png" alt="css">
+      <span>CSS</span>
+    </div>
+
+    <div class="tool html">
+      <img src="imagens/icons/html.png" alt="html">
+      <span>HTML</span>
+    </div>
+
+    <div class="tool js">
+      <img src="imagens/icons/javascript.png" alt="js">
+      <span>JAVASCRIPT</span>
+    </div>
+
+  </div>
+  
+
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens4/slm/slm1.png" alt="Arte 1">
+    <img src="imagens4/slm/slm2.png" alt="Arte 2">
+    <img src="imagens4/slm/slm3.png" alt="Arte 3">
+    <img src="imagens4/slm/slm4.png" alt="Arte 4">
+    <img src="imagens4/slm/slm5.png" alt="Arte 5">
+    <img src="imagens4/slm/slm6.png" alt="Arte 6">
+    <img src="imagens4/slm/slm7.png" alt="Arte 7">
+    <img src="imagens4/slm/slm8.png" alt="Arte 8">
+    <img src="imagens4/slm/slm9.jpg" alt="Arte 9">
+    
+  </div>
+
+  <div class="case-tools">
+
+  <a href="https://eularissavd.github.io/hospital_SLM_publico/" target="_blank" class="tool site">
+    <img src="imagens/icons/site.png">
+    <span>Site</span>
+    <p>Veja o projeto público</p>
+  </a>
+  <a href="https://eularissavd.github.io/hospital_SLM_interno/" target="_blank" class="tool site">
+    <img src="imagens/icons/site.png">
+    <span>Site</span>
+    <p>Veja o projeto interno</p>
+  </a>
+  <a href="https://github.com/eularissavd/hospital_SLM_publico" target="_blank" class="tool github">
+    <img src="imagens/icons/github.png">
+    <span>GitHub</span>
+    <p>Veja o código público</p>
+  </a>
+  <a href="https://github.com/eularissavd/hospital_SLM_interno" target="_blank" class="tool github">
+    <img src="imagens/icons/github.png">
+    <span>GitHub</span>
+    <p>Veja o código interno</p>
+  </a>
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto universitário desenvolvido a partir de um briefing proposto em sala, com o objetivo de criar a presença digital completa de um hospital especializado em doenças hematológicas.
+
+    <p style="text-align: justify;">
+      Inicialmente planejado para ser realizado em grupo, o projeto foi desenvolvido integralmente de forma individual, desde a concepção até a entrega final, abrangendo todas as etapas de criação e execução.
+    </p>
+
+    <p style="text-align: justify;">
+      A proposta consistia em estruturar uma plataforma completa, contemplando diferentes perfis de acesso e necessidades do usuário. A partir disso, foram desenvolvidas duas frentes principais: uma versão institucional voltada ao público geral e uma área interna com acessos restritos.
+    </p>
+
+    <p style="text-align: justify;">
+      O sistema incluiu funcionalidades como:
+
+Área do paciente, com acesso a informações e serviços
+Área médica, com recursos exclusivos para profissionais
+Consulta e retirada de documentos e resultados
+Estrutura de navegação pensada para usabilidade e clareza de informações
+    </p>
+
+    <p style="text-align: justify;">
+        Além do desenvolvimento técnico, o projeto também envolveu a criação de toda a identidade visual da instituição, incluindo elementos gráficos, interface e materiais de papelaria, garantindo consistência entre o ambiente digital e a comunicação da marca.
+    </p>
+
+    <p style="text-align: justify;">
+      A construção foi orientada por princípios de UX/UI, priorizando organização, acessibilidade e experiência do usuário em um contexto sensível como o da área da saúde.
+   </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".slm-hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

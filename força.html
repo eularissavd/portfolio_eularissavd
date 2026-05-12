@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FORÇA AZUL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="forca-azul">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens2/forca/capa-forca.png" class="bg" alt="Capa forca">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Identidade Visual • Branding • Redesign de Marca • Direção de Arte</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case forca">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool photoshop">
+      <img src="imagens/icons/photoshop.png" alt="Photoshop">
+      <span>Photoshop</span>
+    </div>
+
+    <div class="tool figma">
+      <img src="imagens/icons/figma.png" alt="Figma">
+      <span>Figma</span>
+    </div>
+
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/forca/forca1.png" alt="Arte 1">
+    <img src="imagens2/forca/forca2.png" alt="Arte 2">
+    <img src="imagens2/forca/forca3.png" alt="Arte 3">
+    <img src="imagens2/forca/forca4.png"alt="Arte 4">
+    <img src="imagens2/forca/forca5.png"alt="Arte 5">
+    <img src="imagens2/forca/forca6.png"alt="Arte 6">
+    <img src="imagens2/forca/forca7.png"alt="Arte 7">
+    <img src="imagens2/forca/forca8.png"alt="Arte 8">
+    <img src="imagens2/forca/forca9.png"alt="Arte 9">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+        <h2>Sobre o Projeto</h2>
+
+        <p style="text-align: justify;">
+    Projeto desenvolvido em parceria com a gestão da torcida organizada Força Azul, com o objetivo de reconstruir completamente a identidade visual da marca, garantindo originalidade, segurança jurídica e fortalecimento institucional.
+
+A iniciativa surgiu a partir da necessidade de substituir a identidade anterior, que apresentava riscos relacionados a uso indevido de referência visual. Diante disso, o desafio foi criar uma nova proposta 100% autoral, mantendo o reconhecimento da torcida e, ao mesmo tempo, estabelecendo uma identidade mais sólida, moderna e alinhada aos valores da organização.
+
+O projeto envolveu a criação dos principais elementos da marca, incluindo:
+
+Novo mascote, desenvolvido de forma original e representativa
+Tipografia, pensada para transmitir força e legibilidade
+Brasão, redesenhado com foco em impacto visual e versatilidade
+
+A construção visual buscou equilibrar tradição e renovação, preservando a essência da torcida enquanto elevava seu posicionamento e profissionalismo.
+
+Embora tenham sido desenvolvidas aplicações da marca em produtos e materiais, este projeto tem como foco a estruturação da identidade base, destacando o processo de criação e os elementos fundamentais do branding.
+
+O resultado final entrega uma identidade consistente, autoral e preparada para expansão, reforçando a presença da Força Azul dentro e fora do seu contexto de atuação.
+        </p>
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

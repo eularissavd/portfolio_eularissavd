@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HOME</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!----------------------------------------- N A V B A R ------------------------------------------------->
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Arte, tecnologia e criatividade conectadas</h2>
+    <p>Estudante de ADS e apaixonada por design, comunicação e experiências digitais.</p>
+    <a href="projetos.html">
+  <button>Ver projetos</button>
+</a>
+  </div>
+
+  <div class="hero-visual"></div>
+</section>
+
+<!----------------------------------------- A R E A S ------------------------------------------------->
+
+<section class="areas">
+  <a href="projetos.html?filtro=design" class="card"> 🎨 Design   </a>
+  <a href="projetos.html?filtro=dev" class="card">💻 Desenvolvimento</a>
+  <a href="projetos.html?filtro=ilustracao" class="card">✏️ Ilustrações</a>
+  <a href="projetos.html?filtro=conteudo" class="card">📱 Conteúdo</a>
+</section>
+
+<!----------------------------------------- D E S T A Q U E S ------------------------------------------------->
+
+<section id="projetos">
+  <h2 class="titulo-secao">Projetos em destaque</h2>
+
+  <div class="destaques">
+    <a href="lovers.html" class="destaque">
+      <img src="imagens2/lovers/lovers.png">
+      <div>
+        <h3>LOVERS</h3>
+        <p>Live Marketing - Trote universitário</p>
+      </div>
+    </a>
+
+    <a href="chickolobos.html" class="destaque">
+      <img src="imagens1/chickolobos/capa-chickolobos.png">
+      <div>
+        <h3>CHICKOLOBOS</h3>
+        <p>Live Marketing - Trote universitário</p>
+      </div>
+    </a>
+
+    <a href="id-baile.html" class="destaque">
+      <img src="imagens2/baile/capa-baile.png">
+      <div>
+        <h3>ID BAILE</h3>
+        <p>Identidade Visual</p>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="ver-mais-container">
+    <a href="projetos.html">
+      <button class="ver-mais">Ver mais projetos</button>
+    </a>
+  </div>
+
+</section>
+
+<!----------------------------------------- S O B R E ------------------------------------------------->
+
+<section id="sobre" class="sobre-mim">
+  <div class="sobre-container">
+    <div class="sobre-foto">
+      <img src="imagens/foto.jpeg" alt="Larissa">
+    </div>
+    <div class="sobre-texto">
+      <h2>Sobre mim</h2>
+    <p style="text-align: justify;">
+      Me chamo Larissa Vieira Dias e minha trajetória começou cedo: aos 16 anos, iniciei no design gráfico desenvolvendo projetos para familiares e pessoas próximas. Foi nesse momento que nasceu a VD Design, dando início à minha paixão por criar e comunicar através do visual.
+
+Aos 19 anos, ingressei no curso de Design Gráfico na UNICID, onde ampliei minha atuação participando de projetos acadêmicos, campanhas e iniciativas dentro da universidade. Durante essa jornada, fundei uma associação de Design com o propósito de apoiar e conectar estudantes — projeto que segue ativo até hoje e do qual atuo como presidente, celebrando recentemente seu primeiro ano.
+
+Movida pelo interesse em expandir minhas habilidades, aos 21 anos iniciei o curso de Análise e Desenvolvimento de Sistemas na UNICSUL, com o objetivo de integrar comunicação e tecnologia. Foi nesse processo que encontrei meu principal direcionamento profissional nas áreas de UX/UI e desenvolvimento front-end.
+
+Atualmente, aos 22 anos, também curso Publicidade e Propaganda, buscando aprofundar minha visão estratégica sobre marcas, negócios e comunicação. Tenho como plano futuro continuar minha formação na área de tecnologia por meio de uma pós-graduação.
+
+Além da minha atuação profissional, sou fotógrafa amadora e tenho como principal motivação conectar arte, tecnologia e comunicação. Meu foco é criar experiências digitais que equilibrem estética e funcionalidade, sempre com o objetivo de entregar projetos que façam sentido tanto para mim quanto para quem os recebe.
+    </p style="text-align: justify;">
+    </div>
+  </div>
+</section>
+
+<!----------------------------------------- C U R R I C U L O ------------------------------------------------->
+
+<section class="curriculo">
+
+  <div class="folder" onclick="toggleFolder(this)">
+    <div class="folder-header">
+      <h3>Faculdades</h3>
+      <span>+</span>
+    </div>
+    
+    <div class="folder-content">
+      <p>Universidade Cidade de São Paulo (UNICID) - Design Gráfico</p>
+      <p>2022 - 2023</p>
+      <p>Universidade Cruzeiro do Sul (UNICSUL) - Análise e Desenvolvimento de Sistemas</p>
+      <p>2024 - 2026</p>
+      <p>Universidade Cruzeiro do Sul (UNICSUL) - Publicidade e Propaganda</p>
+      <p>2026 - 202x</p>
+    </div>
+  </div>
+
+  <div class="folder" onclick="toggleFolder(this)">
+    <div class="folder-header">
+      <h3>Cursos de TECNOLOGIA</h3>
+      <span>+</span>
+    </div>
+
+    <div class="folder-content">
+      <p>HTML Básico</p>
+      <p>Fundamentos de TI (hardware e software)</p>
+      <p>Python (básico)</p>
+      <p>C# (básico e avançado)</p>
+      <p>Administração de Banco de Dados</p>
+      <p>LGPD (Lei Geral de Proteção de Dados)</p>
+    </div>
+  </div>
+
+  <div class="folder" onclick="toggleFolder(this)">
+    <div class="folder-header">
+      <h3>Cursos de UX/UI & DESIGN</h3>
+      <span>+</span>
+    </div>
+
+    <div class="folder-content">
+      <p>Fundamentos do Design</p>
+      <p>Cores, tipografia e identidade visual</p>
+      <p>Figma (prototipação, auto layout e animações)</p>
+      <p>UX Design</p>
+      <p>UX Writing</p>
+      <p>Design Thinking</p>
+      <p>Design emocional</p>
+    </div>
+  </div>
+  
+  <div class="folder" onclick="toggleFolder(this)">
+    <div class="folder-header">
+      <h3>Cursos de FERRAMENTAS E CRIAÇÃO</h3>
+      <span>+</span>
+    </div>
+
+    <div class="folder-content">
+      <p>Adobe Photoshop</p>
+      <p>Adobe Illustrator</p>
+      <p>Adobe Indesign</p>
+      <p>Adobe After Effects</p>
+      <p>CapCut</p>
+      <p>Canva (design e motion)</p>
+      <p>Premiere Pro (edição de vídeo)</p>
+    </div>
+  </div>
+
+</section>
+
+<!----------------------------------------- C O N T A T O ------------------------------------------------->
+
+<section id="contato" class="contato">
+  <h2>Contato</h2>
+
+<div class="case-tools">
+
+  <a href="https://www.linkedin.com/in/larissa-vieira-dias/" target="_blank" class="tool linkedin">
+    <img src="imagens/icons/Linkedin.png">
+    <span>LinkedIn</span>
+    <p>Conecte-se comigo</p>
+  </a>
+
+  <a href="https://www.instagram.com/eularissavd/" target="_blank" class="tool instagram">
+    <img src="imagens/icons/Instagram.png">
+    <span>Instagram</span>
+    <p>Veja meu dia a dia</p>
+  </a>
+
+  <a href="mailto:vd.design.grafico@gmail.com" class="tool email">
+    <img src="imagens/icons/email.png">
+    <span>Email</span>
+    <p>Entre em contato</p>
+  </a>
+
+  <a href="https://www.behance.net/eularissavd" target="_blank" class="tool behance">
+    <img src="imagens/icons/behance.png">
+    <span>Behance</span>
+    <p>Veja meus projetos</p>
+  </a>
+
+  <a href="https://github.com/eularissavd" target="_blank" class="tool github">
+    <img src="imagens/icons/github.png">
+    <span>GitHub</span>
+    <p>Meus códigos</p>
+  </a>
+
+  <a href="https://wa.me/5511970131874?text=Ol%C3%A1%2C%20vim%20pelo%20seu%20site%2C%20tenho%20interesse%20em%20um%20de%20seus%20servi%C3%A7os" target="_blank" class="tool whatsapp">
+    <img src="imagens/icons/whatsapp.png">
+    <span>whatsapp</span>
+    <p>Venha falar comigo</p>
+  </a>
+
+</div>
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- IDENTIDADE -->
+    <div class="footer-brand">
+      <h2>Larissa Vieira Dias</h2>
+      <p>UX/UI • Comunicação • Design</p>
+    </div>
+
+    <!-- NAVEGAÇÃO -->
+    <div class="footer-nav">
+      <h3>Navegação</h3>
+      <a href="projetos.html">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+
+  </div>
+
+  <!-- LINHA FINAL -->
+  <div class="footer-bottom">
+    <p>© 2026 Larissa Vieira Dias • Todos os direitos reservados</p>
+  </div>
+
+</footer>
+
+<!----------------------------------------- ? ------------------------------------------------->
+
+<script>
+function toggleFolder(selected) {
+  const folders = document.querySelectorAll(".folder");
+
+  folders.forEach(folder => {
+    if (folder !== selected) {
+      folder.classList.remove("open");
+    }
+  });
+
+  selected.classList.toggle("open");
+}
+</script>

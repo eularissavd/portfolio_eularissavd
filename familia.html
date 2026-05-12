@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>FAMÍLIA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="familia">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens2/familia/familia4.png" class="bg" alt="Capa Família Cornedi">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Ilustração • Produtos Personalizados • Mockup • Branding</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case familia">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="case-tools">
+
+    <div class="tool figma">
+      <img src="imagens/icons/figma.png" alt="figma">
+      <span>Figma</span>
+    </div>
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens2/familia/familia1.png" alt="Ilustração 1">
+    <img src="imagens2/familia/familia2.png" alt="Ilustração 2">
+    <img src="imagens2/familia/familia3.png" alt="Ilustração 3">
+    <img src="imagens2/familia/familia4.png" alt="Ilustração 4">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto desenvolvido para a Cupids Store, com foco na criação de uma ilustração personalizada em estilo chibi, representando um casal e suas três gatinhas de forma afetiva, leve e altamente identificável.
+    </p>
+
+    <p style="text-align: justify;">
+      A proposta teve como objetivo traduzir a identidade e a conexão emocional dos clientes em uma peça visual única, valorizando características individuais e criando um resultado com forte apelo emocional — alinhado ao posicionamento da marca, centrado em estilo, personalidade e afeto.
+    </p>
+
+    <p style="text-align: justify;">
+      Além do desenvolvimento da ilustração, o projeto também incluiu a aplicação prática da arte em diferentes contextos de produto, por meio da criação de três mockups distintos, permitindo visualizar o potencial de uso da peça em itens personalizados comercializados pela marca.
+    </p>
+
+    <p style="text-align: justify;">
+      A construção visual seguiu uma abordagem detalhista, com atenção a expressões, cores e composição, garantindo equilíbrio entre estética, legibilidade e identidade visual.
+    </p>
+
+    <p style="text-align: justify;">
+      O resultado final reforça a proposta da Cupids Store de transformar histórias e relações em produtos exclusivos, ampliando o valor percebido e a conexão com o público.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>

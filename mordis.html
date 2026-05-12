@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>MORDIS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="mordis">
+
+<header class="navbar">
+  <a href="index.html" class="logo-container">
+    <img src="imagens/logo.png" alt="Logo">
+    <span>Larissa Vieira Dias</span>
+  </a>
+
+  <nav>
+    <a href="projetos.html">Projetos</a>
+    <a href="index.html#sobre">Sobre</a>
+    <a href="index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <img src="imagens3/mordis/mordis.png" class="bg" alt="Capa mordis">
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h2>Ilustração • Design Gráfico • Branding • Desenvolvimento de Personagem • Mockup</h2>
+  </div>
+
+</section>
+
+<!-- CONTEÚDO -->
+<section class="case mordis">
+
+  <!-- FERRAMENTAS -->
+  <div class="case-tools-title">
+    <h2>FERRAMENTAS</h2>
+  </div>
+
+  <div class="tool figma">
+      <img src="imagens/icons/figma.png" alt="Figma">
+      <span>Figma</span>
+    </div>
+  </div>
+
+  <!-- GALERIA -->
+  <div class="case-gallery">
+    <img src="imagens3/mordis/mordis1.png" alt="Ilustração 1">
+    <img src="imagens3/mordis/mordis2.png" alt="Ilustração 2">
+    <img src="imagens3/mordis/mordis3.png" alt="Ilustração 3">
+    <img src="imagens3/mordis/mordis4.png" alt="Ilustração 4">
+    <img src="imagens3/mordis/mordis5.png" alt="Ilustração 5">
+  </div>
+
+  <!-- RESULTADO -->
+  <div class="case-result">
+    <h2>Sobre o Projeto</h2>
+
+    <p style="text-align: justify;">
+      Projeto desenvolvido para a marca Mr. Mordis, a partir de um contato direto com o fundador durante meu período de formação em Design na universidade.
+    </p>
+
+    <p style="text-align: justify;">
+      A proposta consistiu na criação de um personagem original, alinhado à identidade visual já existente da marca, porém adaptado para uma nova frente: a linha de sorvetes. O desafio foi traduzir os valores e a personalidade da marca em uma representação visual atrativa, coerente e versátil, capaz de se conectar com o público de forma lúdica e memorável.
+    </p>
+
+    <p style="text-align: justify;">
+      O processo criativo envolveu o desenvolvimento de duas versões da ilustração, explorando variações visuais que mantivessem consistência com o branding, ao mesmo tempo em que ampliavam as possibilidades de uso do personagem.
+
+    <p style="text-align: justify;">
+      Além da criação, o projeto também contemplou a aplicação prática da identidade em dois mockups distintos, permitindo visualizar o personagem inserido em contextos reais de produto, reforçando seu potencial comercial e de comunicação.
+    </p>
+
+    <p style="text-align: justify;">
+      A construção visual priorizou expressividade, clareza e adaptação ao universo de consumo, garantindo um resultado alinhado tanto à proposta da marca quanto à experiência do público.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- PARALLAX -->
+<script>
+window.addEventListener("scroll", () => {
+  const bg = document.querySelector(".familia-hero .bg");
+  if (!bg) return;
+
+  let scroll = window.scrollY;
+  bg.style.transform =
+    `translate(-50%, -50%) scale(1.1) translateY(${scroll * 0.2}px)`;
+});
+</script>
+
+<!-- ANIMAÇÃO GALERIA -->
+<script>
+const images = document.querySelectorAll(".case-gallery img");
+
+if (images.length > 0) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  images.forEach(img => observer.observe(img));
+}
+</script>
+
+</body>
+</html>
